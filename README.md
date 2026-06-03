@@ -19,15 +19,16 @@ AR ランタイム切り替え用の環境変数です。
 ```.env
 # xr8 | zapper
 NEXT_PUBLIC_AR_RUNTIME=xr8
-
-# Zapper 実験時に読み込む SDK スクリプト URL（必要な場合のみ）
-NEXT_PUBLIC_ZAPPER_SCRIPT_URL=
 ```
+
+Zapper SDK は `npm install` で導入します（Script 読み込みは不要）。
 
 `NEXT_PUBLIC_AR_RUNTIME` は URL クエリ `arRuntime` で上書きできます。
 
 - `?arRuntime=xr8`
 - `?arRuntime=zapper`
+
+現在の実装では、`zapper` の Indoor モードでも Immersal ローカライズを実行します（レンダラーのフレームキャプチャを利用）。
 
 ## OpenID Connect の設定
 

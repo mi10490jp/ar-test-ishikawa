@@ -35,6 +35,9 @@ importers:
       '@mui/system':
         specifier: ^6.4.9
         version: 6.4.9(@emotion/react@11.14.0(@types/react@19.1.0)(react@19.0.0))(@emotion/styled@11.14.0(@emotion/react@11.14.0(@types/react@19.1.0)(react@19.0.0))(@types/react@19.1.0)(react@19.0.0))(@types/react@19.1.0)(react@19.0.0)
+      '@zappar/zappar-threejs':
+        specifier: 4.3.0
+        version: 4.3.0(three@0.174.0)
       aws-amplify:
         specifier: ^6.14.1
         version: 6.14.1
@@ -84,6 +87,9 @@ importers:
       '@types/eslint-plugin-jsx-a11y':
         specifier: ~6.10.0
         version: 6.10.0
+      '@types/eslint-plugin-promise':
+        specifier: ~7.3.0
+        version: 7.3.0
       '@types/node':
         specifier: ^22.13.14
         version: 22.13.14
@@ -3218,6 +3224,9 @@ packages:
   '@types/eslint-plugin-jsx-a11y@6.10.0':
     resolution: {integrity: sha512-TGKmk2gO6DrvTVADNOGQMqn3SzqcFcJILFnXNllQA34us9uClS3/AsL/cERPz6jS9ePI3bx+1q8/d2GZsxPVYw==}
 
+  '@types/eslint-plugin-promise@7.3.0':
+    resolution: {integrity: sha512-ewgA05z38/jROcbOEs1VFZ5A5rEOYxSQvsWl1xALLUAvwEEdHO7xHS0Y1UQrOgh1w05CUaRIxXyM1HkjeeG5Iw==}
+
   '@types/eslint@9.6.1':
     resolution: {integrity: sha512-FXx2pKgId/WyYo2jXw63kk7/+TY7u7AziEJxJAnSFzHlqTAS3Ync6SvgYAN/k4/PQpnnVuzoMuVnByKK2qp0ag==}
 
@@ -3269,6 +3278,9 @@ packages:
 
   '@types/uuid@9.0.8':
     resolution: {integrity: sha512-jg+97EGIcY9AGHJJRaaPVgetKDsrTgbRjQ5Msgjh/DQKEFl0DtyRr/VCOyD1T2R1MNeWPK/u7JoGhlDZnKBAfA==}
+
+  '@types/w3c-generic-sensor@1.0.10':
+    resolution: {integrity: sha512-C56c4FhueauZcGyez3WHMzQ4LgRkJ6TNYimmYTWF0u1ncaipghmjfB+971/rU7UfrwajJg5OTcv+fp0VjjTzig==}
 
   '@types/webxr@0.5.21':
     resolution: {integrity: sha512-geZIAtLzjGmgY2JUi6VxXdCrTb99A7yP49lxLr2Nm/uIK0PkkxcEi4OGhoGDO4pxCf3JwGz2GiJL2Ej4K2bKaA==}
@@ -3444,6 +3456,18 @@ packages:
         optional: true
       xstate:
         optional: true
+
+  '@zappar/zappar-cv@3.9.2':
+    resolution: {integrity: sha512-4D3dtuY5y9Yw5p1WCWY+xEOx7ik7Nah8ZcBbVfA1T3ybKMOpA1IBcJIFwXu08KtiLzIwvxpEBr0M3/DB73Q4uQ==}
+
+  '@zappar/zappar-threejs@4.3.0':
+    resolution: {integrity: sha512-tXpM08DFcycqno4gTo2FmEI7PN6P4aOmSnmj79xZHR5/CCTAwjvuq8Br2qidP/wT23gq8pyszeRbfVC5ey+b+A==}
+    peerDependencies:
+      three: '>=0.154'
+
+  '@zappar/zappar@4.3.0':
+    resolution: {integrity: sha512-/SJcJvZ/T1adfzoMZAxMZrbjOZYnZsfIHJKJMqCQg4otwXs80m7O6626nZb1Ocejyb2thlnIn7TyfcQ4c9Hpuw==}
+    engines: {node: '>=12.0.0'}
 
   abort-controller@3.0.0:
     resolution: {integrity: sha512-h8lQ8tacZYnR3vNQTgibj+tODHI5/+l06Au2Pcriv/Gmet0eaj4TwWH41sO9wnHDiQsEj19q0drzdWdeAHtweg==}
@@ -4735,6 +4759,9 @@ packages:
 
   getopts@2.3.0:
     resolution: {integrity: sha512-5eDf9fuSXwxBL6q5HX+dhDj+dslFGWzU5thZ9kNKUkcPtaPdatmUFKwHFrLb/uf/WpA4BHET+AX3Scl56cAjpA==}
+
+  gl-matrix@3.4.3:
+    resolution: {integrity: sha512-wcCp8vu8FT22BnvKVPjXa/ICBWRq/zjFfdofZy1WSpQZpphblv12/bOQLBC1rMM7SGOFS9ltVmKOHil5+Ml7gA==}
 
   glob-parent@5.1.2:
     resolution: {integrity: sha512-AOIgSQCepiJYwP3ARnGx+5VnTu2HBYdzbGP45eLw1vr3zB3vZLeyed1sC9hnbcOc9/SrMyM5RPQrkGz4aS9Zow==}
@@ -6802,6 +6829,11 @@ packages:
       eslint: ^8.57.0 || ^9.0.0
       typescript: '>=4.8.4 <5.9.0'
 
+  typescript@2.9.2:
+    resolution: {integrity: sha512-Gr4p6nFNaoufRIY4NMdpQRNmgxVIGMs4Fcu/ujdYk3nAZqk7supzBE9idmvfZIlH/Cuj//dvi+019qEue9lV0w==}
+    engines: {node: '>=4.2.0'}
+    hasBin: true
+
   typescript@4.4.4:
     resolution: {integrity: sha512-DqGhF5IKoBl8WNf8C1gu8q0xZSInh9j1kJJMqT3a94w1JzVaBU4EXOSMrz9yDqMT0xt3selp83fuFMQ0uzv6qA==}
     engines: {node: '>=4.2.0'}
@@ -6821,6 +6853,9 @@ packages:
     resolution: {integrity: sha512-wB6oxxWfS7dzmum7nzXd+m8q5HKzCeoeYMK7Yj+1Fg9GSaGxYn/z+J5iZYGH4RgTSwAsfPfj0UZIY4pn7ttHjw==}
     engines: {node: ^18.20.0 || ^20.10.0 || >=22.0.0}
     hasBin: true
+
+  ua-parser-js@1.0.33:
+    resolution: {integrity: sha512-RqshF7TPTE0XLYAqmjlu5cLLuGdKrNu9O1KLA/qp39QtbZwuzwv1dT46DZSopoUMsYgXpB3Cv8a03FI8b74oFQ==}
 
   ua-parser-js@1.0.40:
     resolution: {integrity: sha512-z6PJ8Lml+v3ichVojCiB8toQJBuwR42ySM4ezjXIqXK3M0HczmKQ3LF4rhU55PfD99KEEXQG6yb7iOMyvYuHew==}
@@ -12570,6 +12605,10 @@ snapshots:
     dependencies:
       '@types/eslint': 9.6.1
 
+  '@types/eslint-plugin-promise@7.3.0':
+    dependencies:
+      '@types/eslint': 9.6.1
+
   '@types/eslint@9.6.1':
     dependencies:
       '@types/estree': 1.0.7
@@ -12623,6 +12662,10 @@ snapshots:
       meshoptimizer: 0.18.1
 
   '@types/uuid@9.0.8': {}
+
+  '@types/w3c-generic-sensor@1.0.10':
+    dependencies:
+      typescript: 2.9.2
 
   '@types/webxr@0.5.21': {}
 
@@ -12804,6 +12847,22 @@ snapshots:
       xstate: 4.38.3
     transitivePeerDependencies:
       - '@types/react'
+
+  '@zappar/zappar-cv@3.9.2':
+    dependencies:
+      '@types/w3c-generic-sensor': 1.0.10
+      gl-matrix: 3.4.3
+      ua-parser-js: 1.0.33
+
+  '@zappar/zappar-threejs@4.3.0(three@0.174.0)':
+    dependencies:
+      '@zappar/zappar': 4.3.0
+      three: 0.174.0
+
+  '@zappar/zappar@4.3.0':
+    dependencies:
+      '@zappar/zappar-cv': 3.9.2
+      gl-matrix: 3.4.3
 
   abort-controller@3.0.0:
     dependencies:
@@ -14415,6 +14474,8 @@ snapshots:
       - supports-color
 
   getopts@2.3.0: {}
+
+  gl-matrix@3.4.3: {}
 
   glob-parent@5.1.2:
     dependencies:
@@ -16561,6 +16622,8 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
+  typescript@2.9.2: {}
+
   typescript@4.4.4: {}
 
   typescript@4.9.5: {}
@@ -16581,6 +16644,8 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
       - typescript
+
+  ua-parser-js@1.0.33: {}
 
   ua-parser-js@1.0.40: {}
 

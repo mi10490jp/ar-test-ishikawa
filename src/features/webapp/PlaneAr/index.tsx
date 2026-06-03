@@ -2,9 +2,9 @@
 import type { JSX } from 'react';
 import type { Subproject, Map } from '@/API';
 import { XR8Plane } from '@/features/webapp/PlaneAr/XR8Plane';
-import { ZapperNotReady } from '@/features/webapp/Zapper/ZapperNotReady';
-import { ZapperSrcModulesContainer } from '@/features/webapp/Zapper/ZapperSrcModulesContainer';
 import { XR8SrcModulesContainer } from '@/features/webapp/XR8/XR8SrcModulesContainer';
+import { ZapperPlane } from '@/features/webapp/Zapper/ZapperPlane';
+import { ZapperSrcModulesContainer } from '@/features/webapp/Zapper/ZapperSrcModulesContainer';
 import { WebappProvider } from '@/contexts/webAppContext';
 import { useArRuntime } from '@/hooks/useArRuntime';
 import { useLazyOidcApi } from '@/hooks/useLazyOidcApi';
@@ -26,7 +26,7 @@ export function PlaneAr({ subproject, map }: Props): JSX.Element {
     >
       {arRuntime === 'zapper' ? (
         <ZapperSrcModulesContainer>
-          <ZapperNotReady target="Plane" />
+          <ZapperPlane />
         </ZapperSrcModulesContainer>
       ) : (
         <XR8SrcModulesContainer>
