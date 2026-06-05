@@ -51,18 +51,21 @@ export function useSubprojectMapWebapp(
   useEffect(() => {
     setNewSubproject(subprojectId).catch((error: unknown) => {
       console.error(error);
+      setSubproject(null);
     });
   }, [subprojectId, setNewSubproject]);
 
   useEffect(() => {
     setNewMap(mapId).catch((error: unknown) => {
       console.error(error);
+      setMap(null);
     });
   }, [mapId, setNewMap]);
 
   useEffect(() => {
     setNewExists(subprojectId, mapId).catch((error: unknown) => {
       console.error(error);
+      setExists(false);
     });
   }, [subprojectId, mapId, setNewExists]);
 

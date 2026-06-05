@@ -9,11 +9,7 @@ type Params = Promise<{
   mapId: string;
 }>;
 
-export default function Page({
-  params,
-}: {
-  params: Params;
-}): JSX.Element | undefined {
+export default function Page({ params }: { params: Params }): JSX.Element {
   const { subprojectId, mapId } = use(params);
   const { subproject, map, exists } = useSubprojectMapWebapp(
     subprojectId,
@@ -21,7 +17,7 @@ export default function Page({
   );
 
   if (subproject === undefined || map === undefined || exists === undefined) {
-    return undefined;
+    return <div>Loading...</div>;
   } else if (subproject == null || map == null || !exists) {
     return <DefaultErrorPage statusCode={404} />;
   }
