@@ -1,13 +1,15 @@
-export const AR_RUNTIMES = ['xr8', 'zapper'] as const;
+export const AR_RUNTIMES = ['xr8', 'zappar'] as const;
 
 export type ArRuntime = (typeof AR_RUNTIMES)[number];
 
 const DEFAULT_AR_RUNTIME: ArRuntime = 'xr8';
 
-function normalizeRuntime(value: string | null | undefined): ArRuntime | undefined {
+function normalizeRuntime(
+  value: string | null | undefined,
+): ArRuntime | undefined {
   if (value == null) return undefined;
   const normalized = value.trim().toLowerCase();
-  if (normalized === 'xr8' || normalized === 'zapper') {
+  if (normalized === 'xr8' || normalized === 'zappar') {
     return normalized;
   }
 

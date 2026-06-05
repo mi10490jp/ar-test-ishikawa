@@ -5,6 +5,6 @@ interface Props {
   children: React.ReactNode;
 }
 
-export function ZapperSrcModulesContainer({ children }: Props): JSX.Element {
+export function ZapparSrcModulesContainer({ children }: Props): JSX.Element {
   return <>{children}</>;
 }

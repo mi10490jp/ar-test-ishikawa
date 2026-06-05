@@ -17,18 +17,18 @@ NEXT_PUBLIC_GRAPHQL_URL=https://xxxxxxxxxxxxxxxxxxxxxxxxxx.appsync-api.ap-northe
 AR ランタイム切り替え用の環境変数です。
 
 ```.env
-# xr8 | zapper
+# xr8 | zappar
 NEXT_PUBLIC_AR_RUNTIME=xr8
 ```
 
-Zapper SDK は `npm install` で導入します（Script 読み込みは不要）。
+Zappar SDK は `npm install` で導入します（Script 読み込みは不要）。
 
 `NEXT_PUBLIC_AR_RUNTIME` は URL クエリ `arRuntime` で上書きできます。
 
 - `?arRuntime=xr8`
-- `?arRuntime=zapper`
+- `?arRuntime=zappar`
 
-現在の実装では、`zapper` の Indoor モードでも Immersal ローカライズを実行します（レンダラーのフレームキャプチャを利用）。
+現在の実装では、`zappar` の Indoor モードでも Immersal ローカライズを実行します（レンダラーのフレームキャプチャを利用）。
 
 ## OpenID Connect の設定
 

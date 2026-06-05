@@ -37,7 +37,7 @@ function getIntrinsicsFromProjection(
   renderer: THREE.WebGLRenderer,
 ): CameraIntrinsics {
   const { width, height } = renderer.domElement;
-  const {elements} = camera.projectionMatrix;
+  const { elements } = camera.projectionMatrix;
 
   return {
     fx: 0.5 * elements[0] * width,
@@ -47,7 +47,7 @@ function getIntrinsicsFromProjection(
   };
 }
 
-export function ZapperImmersalLocalize({
+export function ZapparImmersalLocalize({
   immersalToken,
   immersalMapId,
   mapRoot,

@@ -4,7 +4,7 @@ import * as ZapparThree from '@zappar/zappar-threejs';
 import * as THREE from 'three';
 import type { Map } from '@/API';
 import { XR8Contents } from '@/features/webapp/XR8/XR8Contents';
-import { ZapperImmersalLocalize } from '@/features/webapp/Zapper/ZapperImmersalLocalize';
+import { ZapparImmersalLocalize } from '@/features/webapp/Zappar/ZapparImmersalLocalize';
 import styles from './index.module.css';
 import { useErrorDialog } from '@/contexts/errorDialogContext';
 
@@ -12,7 +12,7 @@ type Props = {
   map: Map;
 };
 
-export function ZapperIndoor({ map }: Props): JSX.Element {
+export function ZapparIndoor({ map }: Props): JSX.Element {
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const frameRef = useRef<number>(undefined);
   const cameraRef = useRef<ZapparThree.Camera>(undefined);
@@ -23,7 +23,7 @@ export function ZapperIndoor({ map }: Props): JSX.Element {
 
   const note = useMemo(
     () =>
-      'Zapper indoor mode: Immersal localization is running from renderer frame capture.',
+      'Zappar indoor mode: Immersal localization is running from renderer frame capture.',
     [],
   );
 
@@ -118,7 +118,7 @@ export function ZapperIndoor({ map }: Props): JSX.Element {
               isGetContents={false}
             />
             {map.immersalToken != null && map.immersalMapId != null && (
-              <ZapperImmersalLocalize
+              <ZapparImmersalLocalize
                 immersalToken={map.immersalToken}
                 immersalMapId={map.immersalMapId}
                 mapRoot={mapRootRef.current}

@@ -3,8 +3,8 @@ import type { JSX } from 'react';
 import type { Subproject, Map } from '@/API';
 import { XR8Indoor } from '@/features/webapp/IndoorAr/XR8Indoor';
 import { XR8SrcModulesContainer } from '@/features/webapp/XR8/XR8SrcModulesContainer';
-import { ZapperIndoor } from '@/features/webapp/Zapper/ZapperIndoor';
-import { ZapperSrcModulesContainer } from '@/features/webapp/Zapper/ZapperSrcModulesContainer';
+import { ZapparIndoor } from '@/features/webapp/Zappar/ZapparIndoor';
+import { ZapparSrcModulesContainer } from '@/features/webapp/Zappar/ZapparSrcModulesContainer';
 import { WebappProvider } from '@/contexts/webAppContext';
 import { useArRuntime } from '@/hooks/useArRuntime';
 import { useLazyOidcApi } from '@/hooks/useLazyOidcApi';
@@ -24,10 +24,10 @@ export function IndoorAr({ subproject, map }: Props): JSX.Element {
       map={map}
       listMapContents={listMapContents}
     >
-      {arRuntime === 'zapper' ? (
-        <ZapperSrcModulesContainer>
-          <ZapperIndoor map={map} />
-        </ZapperSrcModulesContainer>
+      {arRuntime === 'zappar' ? (
+        <ZapparSrcModulesContainer>
+          <ZapparIndoor map={map} />
+        </ZapparSrcModulesContainer>
       ) : (
         <XR8SrcModulesContainer>
           <XR8Indoor map={map} />

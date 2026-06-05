@@ -4,7 +4,7 @@ import * as ZapparThree from '@zappar/zappar-threejs';
 import * as THREE from 'three';
 import styles from './index.module.css';
 
-export function ZapperPlane(): JSX.Element {
+export function ZapparPlane(): JSX.Element {
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const frameRef = useRef<number>(undefined);
   const [isPlaced, setIsPlaced] = useState(false);
